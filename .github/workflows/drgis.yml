@@ -14,5 +14,5 @@ jobs:
       contents: write
     with:
       # 初回リリース（v1.0.0）が済んだら true にすると、以後は main へのマージで version が上がるたびに自動でリリースされる
-      auto_release: false
+      auto_release: true
     secrets: inherit
