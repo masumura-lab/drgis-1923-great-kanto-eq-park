@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "関東大震災震災復興公園（東京市） / Parks in the reconstruction plan after the 1923 Great Kanto Earthquake (Tokyo City)",
-  "description": "<p>関東大震災からの復興事業で整備された公園と、既設の公園・準公園の区域を、『帝都復興事業圖表』（東京市役所, 1930）の図から作成したデータです。</p><p>国が施行した3つの復興大公園（隅田公園・浜町公園・錦糸公園）、東京市が施行した復興小公園、既設公園、準公園（神社境内など）を区分して収録しています。</p><p>復興小公園の現在の位置と概要は、別のデータセット「関東大震災復興小公園（東京市）」（drgis-1923-great-kanto-eq-smallpark）にポイントで収録しています。</p><p>Polygons of parks shown on a 1930 map of the reconstruction projects after the 1923 Great Kanto Earthquake in Tokyo City, classified into large reconstruction parks (national), small reconstruction parks (city), existing parks and quasi-parks.</p><h4>出典資料 / Sources</h4><ul><li>東京市『帝都復興事業圖表』東京市役所, 1930</li></ul>",
+  "description": "<p>関東大震災からの復興事業で整備された公園と、既設の公園・準公園の区域を、『帝都復興事業圖表』（東京市役所, 1930）の図から作成したデータです。</p><p>国が施行した3つの復興大公園（隅田公園・浜町公園・錦糸公園）、東京市が施行した復興小公園、既設公園、準公園（神社境内など）を区分して収録しています。</p><p>復興小公園の現在の位置と概要は、別のデータセット「関東大震災復興小公園（東京市）」（drgis-1923-great-kanto-eq-smallpark）にポイントで収録しています。</p><p>Polygons of parks shown on a 1930 map of the reconstruction projects after the 1923 Great Kanto Earthquake in Tokyo City, classified into large reconstruction parks (national), small reconstruction parks (city), existing parks and quasi-parks.</p><h4>出典資料 / Sources</h4><ul><li>東京市『帝都復興事業圖表』東京市役所, 1930（（公財）後藤・安田記念東京都市研究所 市政専門図書館所蔵、同館よりデータの提供を受けた）</li></ul>",
   "creators": [
     {
       "name": "佐々木, 里菜",
