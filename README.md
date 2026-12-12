@@ -32,7 +32,6 @@
 | ファイル | 内容 | ジオメトリ |
 |---|---|---|
 | `drgis-1923-great-kanto-eq-park.gpkg` のレイヤー `tokyo` / `drgis-1923-great-kanto-eq-park_tokyo.geojson` | 東京市 | Polygon |
-| `drgis-1923-great-kanto-eq-park_tokyo_genzu.tif` | 『帝都復興事業圖表』の公園の図をジオリファレンスした画像（GeoTIFF、約1.45GB） | ラスタ |
 
 ## 元のデータ（出典資料）
 
@@ -40,7 +39,7 @@
 
 ## データ作成方法
 
-『帝都復興事業圖表』の公園の図をスキャンしてジオリファレンスし、佐々木里菜が公園の区域をトレースした（2022年）。
+『帝都復興事業圖表』の公園の図を独自にジオリファレンスし、佐々木里菜が公園の区域をトレースした（2022年）。
 
 2026年の移行時に、GISソフトが付けた列（FID・Shape_Leng・Shape_Area）を除き、区分の番号（category）に区分名（category_name）を加えた。
 
