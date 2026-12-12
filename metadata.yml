@@ -1,0 +1,69 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+
+id: drgis-1923-great-kanto-eq-park
+title:
+  ja: 関東大震災震災復興公園（東京市）
+  en: Parks in the reconstruction plan after the 1923 Great Kanto Earthquake (Tokyo City)
+description:
+  ja: |
+    関東大震災からの復興事業で整備された公園と、既設の公園・準公園の区域を、『帝都復興事業圖表』（東京市役所, 1930）の図から作成したデータです。
+    国が施行した3つの復興大公園（隅田公園・浜町公園・錦糸公園）、東京市が施行した復興小公園、既設公園、準公園（神社境内など）を区分して収録しています。
+    復興小公園の現在の位置と概要は、別のデータセット「関東大震災復興小公園（東京市）」（drgis-1923-great-kanto-eq-smallpark）にポイントで収録しています。
+  en: |
+    Polygons of parks shown on a 1930 map of the reconstruction projects after the 1923 Great Kanto Earthquake in Tokyo City, classified into large reconstruction parks (national), small reconstruction parks (city), existing parks and quasi-parks.
+event: 1923-great-kanto-eq
+regions: [東京市]
+period: "1923-1930"
+version: 1.0.0
+release_date: "2026-12-12"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 佐々木
+    given_name: 里菜
+    affiliation: 東京都立大学
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興GISデータアーカイブ」
+
+sources:
+  - text: 東京市『帝都復興事業圖表』東京市役所, 1930
+method: |
+  『帝都復興事業圖表』の公園の図をスキャンしてジオリファレンスし、佐々木里菜が公園の区域をトレースした（2022年）。
+  2026年の移行時に、GISソフトが付けた列（FID・Shape_Leng・Shape_Area）を除き、区分の番号（category）に区分名（category_name）を加えた。
+accuracy: |
+  原図のジオリファレンスとトレースによる位置誤差を含む。
+  原図に名称が書かれていない区域は、公園名（name）を空欄としている。
+  同じ公園が複数の区域に分かれている場合がある（例：隅田公園）。
+crs: 6668
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京市
+    geometry_type: Polygon
+
+attributes:
+  - name: category
+    type: integer
+    description: 公園の区分（1：復興大公園（国施行）、2：復興小公園（市施行）、3：既設公園、4：準公園）
+  - name: category_name
+    type: string
+    description: 公園の区分名
+  - name: name
+    type: string
+    description: 公園名（原図に名称がない区域は空欄）
+
+extra_assets:
+  - name: drgis-1923-great-kanto-eq-park_tokyo_genzu.tif
+    description: 『帝都復興事業圖表』の公園の図をジオリファレンスした画像（GeoTIFF、約1.45GB）
+
+related_maps:
+  - title: 地図と振り返る関東大震災100年
+    url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
+related_publications: []
+keywords: [関東大震災, 震災復興, 復興公園, 復興小公園, 公園, 東京, GIS]
