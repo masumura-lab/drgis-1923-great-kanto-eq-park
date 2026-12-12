@@ -31,9 +31,9 @@ license: CC-BY-4.0
 citation_text: 「災害復興GISデータアーカイブ」
 
 sources:
-  - text: 東京市『帝都復興事業圖表』東京市役所, 1930
+  - text: 東京市『帝都復興事業圖表』東京市役所, 1930（（公財）後藤・安田記念東京都市研究所 市政専門図書館所蔵、同館よりデータの提供を受けた）
 method: |
-  『帝都復興事業圖表』の公園の図をスキャンしてジオリファレンスし、佐々木里菜が公園の区域をトレースした（2022年）。
+  （公財）後藤・安田記念東京都市研究所 市政専門図書館所蔵の『帝都復興事業圖表』のデータの提供を受け、公園の図を独自にジオリファレンスし、佐々木里菜が公園の区域をトレースした（2022年）。
   2026年の移行時に、GISソフトが付けた列（FID・Shape_Leng・Shape_Area）を除き、区分の番号（category）に区分名（category_name）を加えた。
 accuracy: |
   原図のジオリファレンスとトレースによる位置誤差を含む。
@@ -58,9 +58,7 @@ attributes:
     type: string
     description: 公園名（原図に名称がない区域は空欄）
 
-extra_assets:
-  - name: drgis-1923-great-kanto-eq-park_tokyo_genzu.tif
-    description: 『帝都復興事業圖表』の公園の図をジオリファレンスした画像（GeoTIFF、約1.45GB）
+extra_assets: []                # 原図（帝都復興事業圖表）の画像は公開しない（2026-12-12 決定）
 
 related_maps:
   - title: 地図と振り返る関東大震災100年
